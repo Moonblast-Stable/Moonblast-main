@@ -36,7 +36,7 @@
     "format:check": "prettier --check \"**/*.{js,md,html,yaml,yml}\""
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.98.0",
+    "@anthropic-ai/sdk": "^0.102.0",
     "@stellar/stellar-sdk": "^15.0.1",
     "@x402/core": "^2.9.0",
     "@x402/express": "^2.9.0",
